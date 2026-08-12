@@ -1,0 +1,9 @@
+# Runtime
+fastapi>=0.110,<1.0
+uvicorn>=0.29,<1.0
+psutil>=5.9,<7.0
+pydantic>=2.0,<3.0
+
+# Dev / test
+pytest>=8.0,<9.0
+httpx>=0.27,<1.0

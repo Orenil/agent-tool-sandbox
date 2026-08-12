@@ -1,0 +1,9 @@
+[project]
+name = "agent-tool-sandbox"
+version = "1.0.0"
+description = "Isolated execution runtime for LLM-agent tool calls with per-call resource limits and a capability-based permission model."
+requires-python = ">=3.9"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
